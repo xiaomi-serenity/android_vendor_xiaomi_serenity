@@ -17512,6 +17512,7 @@ PRODUCT_PACKAGES += \
     ai_engine-default.xml \
     android.hardware.biometrics.face-v4.xml \
     android.hardware.camera.provider.xml \
+    android.hardware.gatekeeper-service.trusty.xml \
     android.hardware.ir-service.unisoc.xml \
     android.hardware.security.keymint-service.unisoc.rust.trusty.xml \
     android.hardware.unisoc-thermal-service.xml \

@@ -439,10 +439,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/serenity/proprietary/vendor/etc/blackAppList.xml:$(TARGET_COPY_OUT_VENDOR)/etc/blackAppList.xml \
     vendor/xiaomi/serenity/proprietary/vendor/etc/bluetooth_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_audio_policy_configuration.xml \
     vendor/xiaomi/serenity/proprietary/vendor/etc/bluetooth_audio_policy_configuration_disable_offload.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_audio_policy_configuration_disable_offload.xml \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/boringssl_self_test.no_zygote.rc:$(TARGET_COPY_OUT_VENDOR)/etc/boringssl_self_test.no_zygote.rc \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/boringssl_self_test.zygote32.rc:$(TARGET_COPY_OUT_VENDOR)/etc/boringssl_self_test.zygote32.rc \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/boringssl_self_test.zygote64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/boringssl_self_test.zygote64.rc \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/boringssl_self_test.zygote64_32.rc:$(TARGET_COPY_OUT_VENDOR)/etc/boringssl_self_test.zygote64_32.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/bpf/filterPowerSupplyEvents.o:$(TARGET_COPY_OUT_VENDOR)/etc/bpf/filterPowerSupplyEvents.o \
     vendor/xiaomi/serenity/proprietary/vendor/etc/build_flags.json:$(TARGET_COPY_OUT_VENDOR)/etc/build_flags.json \
     vendor/xiaomi/serenity/proprietary/vendor/etc/camera/3rdpool/supernight/supernight_new/config/Android.mk:$(TARGET_COPY_OUT_VENDOR)/etc/camera/3rdpool/supernight/supernight_new/config/Android.mk \
@@ -539,7 +535,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/autotest.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/autotest.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/bluetooth-service-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/bluetooth-service-default.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/boardid.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/boardid.rc \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/init/boringssl_self_test.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/boringssl_self_test.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/charge.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/charge.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/charge_aged_info.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/charge_aged_info.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/charged.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/charged.rc \
@@ -17562,7 +17557,6 @@ PRODUCT_PACKAGES += \
     beerocks_fronthaul \
     bml_service \
     boardid_bin \
-    boringssl_self_test64 \
     btools \
     cam_als_tool \
     camera.postproctest \

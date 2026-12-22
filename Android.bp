@@ -21179,6 +21179,7 @@ prebuilt_etc_xml {
     filename: "compatibility_matrix.xml",
     sub_dir: "vintf",
     soc_specific: true,
+    overrides: ["vendor_compatibility_matrix.xml"],
 }
 
 prebuilt_etc_xml {

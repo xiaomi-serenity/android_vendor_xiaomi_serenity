@@ -17587,7 +17587,6 @@ PRODUCT_PACKAGES += \
     android.hardware.biometrics.udfpsfingerprint-service \
     android.hardware.bluetooth-service.unisoc \
     android.hardware.camera.provider-service \
-    android.hardware.gatekeeper-service.nonsecure \
     android.hardware.gatekeeper-service.trusty \
     android.hardware.graphics.composer3-service \
     android.hardware.ir-service.unisoc \

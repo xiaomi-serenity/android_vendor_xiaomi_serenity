@@ -322,11 +322,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/serenity/proprietary/vendor/etc/UMS9230T_power_scene_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/UMS9230T_power_scene_config.xml \
     vendor/xiaomi/serenity/proprietary/vendor/etc/UMS9230_power_scene_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/UMS9230_power_scene_config.xml \
     vendor/xiaomi/serenity/proprietary/vendor/etc/a2dp_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dp_audio_policy_configuration.xml \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/aconfig/flag.info:$(TARGET_COPY_OUT_VENDOR)/etc/aconfig/flag.info \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/aconfig/flag.map:$(TARGET_COPY_OUT_VENDOR)/etc/aconfig/flag.map \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/aconfig/flag.val:$(TARGET_COPY_OUT_VENDOR)/etc/aconfig/flag.val \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/aconfig/package.map:$(TARGET_COPY_OUT_VENDOR)/etc/aconfig/package.map \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/aconfig_flags.pb:$(TARGET_COPY_OUT_VENDOR)/etc/aconfig_flags.pb \
     vendor/xiaomi/serenity/proprietary/vendor/etc/aidl/hfp/hfp_codec_capabilities.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/hfp/hfp_codec_capabilities.xml \
     vendor/xiaomi/serenity/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs \
     vendor/xiaomi/serenity/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs \

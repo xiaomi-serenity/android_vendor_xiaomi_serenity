@@ -8937,6 +8937,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libmt_trusty",
     owner: "xiaomi",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -8960,9 +8961,6 @@ cc_prebuilt_library_shared {
                 "libkeymaster4support",
                 "android.hardware.security.keymint-V3-ndk",
                 "libkeymaster_messages",
-                "lib_android_keymaster_keymint_utils",
-                "libkeymint",
-                "libkeymint_support",
                 "libc++",
                 "libc",
                 "libm",

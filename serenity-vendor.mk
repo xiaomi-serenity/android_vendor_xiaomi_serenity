@@ -17643,7 +17643,7 @@ PRODUCT_PACKAGES += \
     nvmerge \
     refnotify \
     rpmbserver \
-    sensortest \
+    serenity_sensortest \
     slogmodem_vendor \
     splpath_util \
     sprdsocketproxyd \

@@ -721,6 +721,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "fingerprint.goodix.default",
     owner: "xiaomi",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -1551,6 +1552,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libMiVideoFilter",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1578,6 +1580,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libOpenCL",
     owner: "xiaomi",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -1921,6 +1924,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libTrueSight",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3013,6 +3017,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libanc_night_new",
     owner: "xiaomi",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -3112,6 +3117,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libarcsoft_beautyshot",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3197,6 +3203,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libbcl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8837,6 +8844,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libmorpho_ImageRefiner",
     owner: "xiaomi",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -8861,6 +8869,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libmorpho_internal_image_refiner_new",
     owner: "xiaomi",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -8951,6 +8960,9 @@ cc_prebuilt_library_shared {
                 "libkeymaster4support",
                 "android.hardware.security.keymint-V3-ndk",
                 "libkeymaster_messages",
+                "lib_android_keymaster_keymint_utils",
+                "libkeymint",
+                "libkeymint_support",
                 "libc++",
                 "libc",
                 "libm",
@@ -14596,6 +14608,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libtensorflowlite_c_gpu",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -15459,6 +15472,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libunisocisc",
     owner: "xiaomi",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -15634,6 +15648,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libunisocrtp",
     owner: "xiaomi",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -16506,6 +16521,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libvdspservice_sdk",
     owner: "xiaomi",
+    check_elf_files: false,
     strip: {
         none: true,
     },

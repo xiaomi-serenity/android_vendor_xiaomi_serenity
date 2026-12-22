@@ -17532,6 +17532,8 @@ PRODUCT_PACKAGES += \
     vendor.sprd.hardware.aiserver-default.xml \
     vendor.sprd.hardware.thermal-service.xml \
     vendor.xiaomi.hardware.micharge-service.xml \
+    serenity_vendor_manifest.xml \
+    serenity_vendor_compatibility_matrix.xml \
     manifest_serenity_EEA.xml \
     manifest_serenity_GL.xml \
     manifest_serenity_GLA.xml \

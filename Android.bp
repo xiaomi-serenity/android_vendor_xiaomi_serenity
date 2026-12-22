@@ -21150,6 +21150,24 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
+    name: "serenity_vendor_manifest.xml",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/vintf/manifest.xml",
+    filename: "manifest.xml",
+    sub_dir: "vintf",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "serenity_vendor_compatibility_matrix.xml",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/vintf/compatibility_matrix.xml",
+    filename: "compatibility_matrix.xml",
+    sub_dir: "vintf",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
     name: "manifest_serenity_EEA.xml",
     owner: "xiaomi",
     src: "proprietary/vendor/etc/vintf/manifest_serenity_EEA.xml",
@@ -22417,6 +22435,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "android.hardware.security.keymint-service",
     owner: "xiaomi",
+    prefer: true,
     target: {
         android_arm64: {
             srcs: [

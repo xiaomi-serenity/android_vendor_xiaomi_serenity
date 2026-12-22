@@ -591,7 +591,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/serenity/proprietary/vendor/etc/init/yloglite.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/yloglite.rc \
     vendor/xiaomi/serenity/proprietary/vendor/etc/isppipeline/props.xml:$(TARGET_COPY_OUT_VENDOR)/etc/isppipeline/props.xml \
     vendor/xiaomi/serenity/proprietary/vendor/etc/le_audio_codec_capabilities.xml:$(TARGET_COPY_OUT_VENDOR)/etc/le_audio_codec_capabilities.xml \
-    vendor/xiaomi/serenity/proprietary/vendor/etc/linker.config.pb:$(TARGET_COPY_OUT_VENDOR)/etc/linker.config.pb \
     vendor/xiaomi/serenity/proprietary/vendor/etc/log_settings.xml:$(TARGET_COPY_OUT_VENDOR)/etc/log_settings.xml \
     vendor/xiaomi/serenity/proprietary/vendor/etc/log_settings_autotest.xml:$(TARGET_COPY_OUT_VENDOR)/etc/log_settings_autotest.xml \
     vendor/xiaomi/serenity/proprietary/vendor/etc/log_settings_cali.xml:$(TARGET_COPY_OUT_VENDOR)/etc/log_settings_cali.xml \
